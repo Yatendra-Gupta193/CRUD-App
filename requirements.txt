@@ -5,7 +5,7 @@ anyio==4.10.0
 asgiref==3.11.0
 attrs==25.3.0
 bcrypt==5.0.0
-blinker==1.9.0
+blinker==1.9.0 
 cachetools==5.5.2
 certifi==2025.1.31
 charset-normalizer==3.4.1
