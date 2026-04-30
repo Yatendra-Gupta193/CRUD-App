@@ -1,4 +1,4 @@
-# CRUD Web Application (Flask)
+# CRUD Web Application (Flask)  
 
 This is a simple CRUD (Create, Read, Update, Delete) web application built using **Flask**. It demonstrates basic database operations with a clean and structured backend.
 
